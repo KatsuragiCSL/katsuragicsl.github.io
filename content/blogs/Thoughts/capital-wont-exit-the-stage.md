@@ -113,6 +113,12 @@ For equity investors, Scenario C harbors an even sharper irony: **even if you pi
 ### 3. Scenario A (Anti-Climax Plateau): The Awkward Extension of the Old World
 If AI genuinely hits the economic substitution floor and triggers an unprofitable Capex bust, the compute infrastructure chain will experience a brutal 2000-style fiber-optic washout—when network equipment makers lost 80% to 90% of their value even though the cheap dark fiber they left behind enabled the next twenty years of software giants. That outcome is the kindest to traditional banks and homeowners, yet it leaves bond markets with a bitter hangover: developed nations today run massive structural deficits partly on an implicit bet that an AI productivity miracle will outgrow the debt. If that miracle fails to materialize, the old bills of high debt and aging populations still come due through grinding inflation.
 
+### 4. Scenario D (Transition Breakdown): Wartime Pricing and the Death of Cross-Border Paper
+
+If the transition ruptures into great-power conflict or a political hard brake, markets stop pricing discounted cash flows and start pricing jurisdiction, survival, and physical custody. Globalized equity multiples—built on decades of frictionless supply chains and enforceable cross-border ownership—shatter almost overnight as sanctions, export bans, and asset freezes turn counterparty risk from a legal footnote into the dominant variable. Commercial banks are pulled into wartime credit rationing, capital controls, and de facto state direction, while core financial hubs lose their safe-haven premium to physical assets that cannot be printed or remotely frozen: defense capacity, domestic energy, critical commodities, productive farmland, and physical gold held within secure jurisdictions.
+
+Even if the breakdown stops short of hot war—say, a populist backlash that freezes automation through punitive taxes and Neo-Luddite regulation—the macroeconomic outcome is classic stagflation. Productivity stalls just as fiscal obligations surge, pushing governments into deep financial repression and persistently negative real interest rates. Sovereign bond markets then fracture sharply along physical lines: blocs with self-sufficient energy, food, and industrial bases retain a floor under their credit, while import-dependent debtors watch their paper claims steadily reprice against hard commodities.
+
 ---
 
 ## Conclusion
