@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Hong-Kong on Script Adults</title><link>https://katsuragicsl.github.io/tags/hong-kong/</link><description>Recent content in Hong-Kong on Script Adults</description><image><title>Script Adults</title><url>https://katsuragicsl.github.io/images/papermod-cover.png</url><link>https://katsuragicsl.github.io/images/papermod-cover.png</link></image><generator>Hugo -- 0.140.0</generator><language>en-us</language><lastBuildDate>Sat, 05 Dec 2026 01:41:43 +0800</lastBuildDate><atom:link href="https://katsuragicsl.github.io/tags/hong-kong/index.xml" rel="self" type="application/rss+xml"/><item><title>Testing the Li's Force Field Hypothesis: An 81-Year Statistical Audit of Hong Kong Signal No. 8 Timing (1946–2026)</title><link>https://katsuragicsl.github.io/papers/testing-lis-force-field/</link><pubDate>Sat, 05 Dec 2026 00:40:00 +0800</pubDate><guid>https://katsuragicsl.github.io/papers/testing-lis-force-field/</guid><description>&lt;script src= '/js/pdf-js/build/pdf.js'>&lt;/script>
+&lt;style>
+#embed-pdf-container {
+position: relative;
+width: 100%;
+height: auto;
+min-height: 20vh;
+}
+.pdf-canvas {
+border: 1px solid black;
+direction: ltr;
+width: 100%;
+height: auto;
+display: none;
+}
+#the-canvas {
+border: 1px solid black;
+direction: ltr;
+width: 100%;
+height: auto;
+display: none;
+}
+.pdf-loadingWrapper {
+display: none;
+justify-content: center;
+align-items: center;
+width: 100%;
+height: 350px;
+}
+.pdf-loading {
+display: inline-block;
+width: 50px;
+height: 50px;
+border: 3px solid #d2d0d0;;
+border-radius: 50%;
+border-top-color: #383838;
+animation: spin 1s ease-in-out infinite;
+-webkit-animation: spin 1s ease-in-out infinite;
+}
+#overlayText {
+word-wrap: break-word;
+display: grid;
+justify-content: end;
+}
+#overlayText a {
+position: relative;
+top: 10px;
+right: 4px;
+color: #000;
+margin: auto;
+background-color: #eeeeee;
+padding: 0.3em 1em;
+border: solid 2px;
+border-radius: 12px;
+border-color: #00000030;
+text-decoration: none;
+}
+#overlayText svg {
+height: clamp(1em, 2vw, 1.4em);
+width: clamp(1em, 2vw, 1.4em);
+}
+@keyframes spin {
+to { -webkit-transform: rotate(360deg); }
+}
+@-webkit-keyframes spin {
+to { -webkit-transform: rotate(360deg); }
+}
+&lt;/style>&lt;div class="embed-pdf-container" id="embed-pdf-container-552a7f30">
+&lt;div class="pdf-loadingWrapper" id="pdf-loadingWrapper-552a7f30">
+&lt;div class="pdf-loading" id="pdf-loading-552a7f30">&lt;/div>
+&lt;/div>
+&lt;div id="overlayText">
+&lt;a href="https://katsuragicsl.github.io/preprints/testing-lis-force-field.pdf" aria-label="Download" download>
+&lt;svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18">
+&lt;path d="M9 13c.3 0 .5-.1.7-.3L15.4 7 14 5.6l-4 4V1H8v8.6l-4-4L2.6 7l5.7 5.7c.2.2.4.3.7.3zm-7 2h14v2H2z" />
+&lt;/svg>
+&lt;/a>
+&lt;/div>
+&lt;canvas class="pdf-canvas" id="pdf-canvas-552a7f30">&lt;/canvas>
+&lt;/div>
+&lt;div class="pdf-paginator" id="pdf-paginator-552a7f30">
+&lt;button id="pdf-prev-552a7f30">Previous&lt;/button>
+&lt;button id="pdf-next-552a7f30">Next&lt;/button> &amp;nbsp; &amp;nbsp;
+&lt;span>
+&lt;span class="pdf-pagenum" id="pdf-pagenum-552a7f30">&lt;/span> / &lt;span class="pdf-pagecount" id="pdf-pagecount-552a7f30">&lt;/span>
+&lt;/span>
+&lt;a class="pdf-source" id="pdf-source-552a7f30" href="https://katsuragicsl.github.io/preprints/testing-lis-force-field.pdf">[pdf]&lt;/a>
+&lt;/div>
+&lt;noscript>
+View the PDF file &lt;a class="pdf-source" id="pdf-source-noscript-552a7f30" href="https://katsuragicsl.github.io/preprints/testing-lis-force-field.pdf">here&lt;/a>.
+&lt;/noscript>
+&lt;script type="text/javascript">
+(function(){
+var url = '\/preprints\/testing-lis-force-field.pdf';
+var hidePaginator = "" === "true";
+var hideLoader = "" === "true";
+var selectedPageNum = parseInt("") || 1;
+var pdfjsLib = window['pdfjs-dist/build/pdf'];
+if (pdfjsLib.GlobalWorkerOptions.workerSrc == '')
+pdfjsLib.GlobalWorkerOptions.workerSrc = "https:\/\/katsuragicsl.github.io\/" + 'js/pdf-js/build/pdf.worker.js';
+var pdfDoc = null,
+pageNum = selectedPageNum,
+pageRendering = false,
+pageNumPending = null,
+scale = 3,
+canvas = document.getElementById('pdf-canvas-552a7f30'),
+ctx = canvas.getContext('2d'),
+paginator = document.getElementById("pdf-paginator-552a7f30"),
+loadingWrapper = document.getElementById('pdf-loadingWrapper-552a7f30');
+showPaginator();
+showLoader();
+function renderPage(num) {
+pageRendering = true;
+pdfDoc.getPage(num).then(function(page) {
+var viewport = page.getViewport({scale: scale});
+canvas.height = viewport.height;
+canvas.width = viewport.width;
+var renderContext = {
+canvasContext: ctx,
+viewport: viewport
+};
+var renderTask = page.render(renderContext);
+renderTask.promise.then(function() {
+pageRendering = false;
+showContent();
+if (pageNumPending !== null) {
+renderPage(pageNumPending);
+pageNumPending = null;
+}
+});
+});
+document.getElementById('pdf-pagenum-552a7f30').textContent = num;
+}
+function showContent() {
+loadingWrapper.style.display = 'none';
+canvas.style.display = 'block';
+}
+function showLoader() {
+if(hideLoader) return
+loadingWrapper.style.display = 'flex';
+canvas.style.display = 'none';
+}
+function showPaginator() {
+if(hidePaginator) return
+paginator.style.display = 'block';
+}
+function queueRenderPage(num) {
+if (pageRendering) {
+pageNumPending = num;
+} else {
+renderPage(num);
+}
+}
+function onPrevPage() {
+if (pageNum &lt;= 1) {
+return;
+}
+pageNum--;
+queueRenderPage(pageNum);
+}
+document.getElementById('pdf-prev-552a7f30').addEventListener('click', onPrevPage);
+function onNextPage() {
+if (pageNum >= pdfDoc.numPages) {
+return;
+}
+pageNum++;
+queueRenderPage(pageNum);
+}
+document.getElementById('pdf-next-552a7f30').addEventListener('click', onNextPage);
+pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
+pdfDoc = pdfDoc_;
+var numPages = pdfDoc.numPages;
+document.getElementById('pdf-pagecount-552a7f30').textContent = numPages;
+if(pageNum > numPages) {
+pageNum = numPages
+}
+renderPage(pageNum);
+});
+})();
+&lt;/script></description></item><item><title>用81年天文台數據實測李氏力場: 平日朝早 5–7 點落波係周末嘅 4.4 倍</title><link>https://katsuragicsl.github.io/blogs/misc/testing-lis-force-field/</link><pubDate>Sat, 05 Dec 2026 00:40:00 +0800</pubDate><guid>https://katsuragicsl.github.io/blogs/misc/testing-lis-force-field/</guid><description>&lt;blockquote>
+&lt;p>想睇懶係嘢paper：&lt;a href="https://katsuragicsl.github.io/papers/testing-lis-force-field/">Testing the Li&amp;rsquo;s Force Field Hypothesis (PDF)&lt;/a>。
+想自己run script驗證，可以download：&lt;a href="https://katsuragicsl.github.io/testing-lis-force-field/analyze_lis_force_field.py">analyze_lis_force_field.py&lt;/a>。&lt;/p>
+&lt;/blockquote>
+&lt;p>香港打工仔成日笑「李氏力場」：每次打風都覺得 8 號波專揀夜晚收工先掛、朝早臨返工就落波。&lt;/p>
+&lt;p>我攞咗香港天文台由 &lt;strong>1946 年到 2026 年（81 年）&lt;/strong> 嘅官方熱帶氣旋警告資料庫，合併連續 8/9/10 號信號得出 &lt;strong>134 次獨立 8 號波以上事件（共 2,124.5 小時）&lt;/strong>，做咗一次統計實測。結果發現天文台真係特別中意平日朝早臨返工落波：&lt;/p>
+&lt;hr>
+&lt;h3 id="結論講先">結論講先&lt;/h3>
+&lt;ol>
+&lt;li>&lt;strong>「成日都係平日朝早 5–7 點落波」係真嘅&lt;/strong>
+&lt;ul>
+&lt;li>&lt;strong>颱風唔識睇日曆&lt;/strong>——如果朝早 5–7 點落波係自然現象，星期六日應該一樣多。&lt;/li>
+&lt;li>但將 134 次落波拆開 &lt;strong>平日（96 次） vs 周末（38 次）&lt;/strong> 嚟睇：
+&lt;ul>
+&lt;li>&lt;strong>平日 05:00–06:59 落波&lt;/strong>：&lt;strong>19 / 96 次 = 19.8%&lt;/strong>&lt;/li>
+&lt;li>&lt;strong>周末 05:00–06:59 落波&lt;/strong>：得 &lt;strong>2 / 38 次 = 5.3%&lt;/strong>&lt;/li>
+&lt;li>即係話平日臨天光落波嘅次數係周末臨天光落波嘅&lt;strong>4.4倍&lt;/strong>&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>另外，&lt;strong>平日朝早 08:00–08:59（返工高峰），81 年嚟掛過 0 次 8 號波（0 / 99）&lt;/strong>&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>&lt;strong>「平日唔打風」或者「平日壓住 3 號波唔升 8 號」就唔係真嘅&lt;/strong>
+&lt;ul>
+&lt;li>一個禮拜有168個鐘，平日辦公時間總共45個鐘&lt;/li>
+&lt;li>8號波發生喺平日返工時間（星期一至五 09:00–18:00）嘅總時數佔 &lt;strong>25.76%&lt;/strong>，同random（45 / 168 小時 = &lt;strong>26.79%&lt;/strong>）無分別。&lt;/li>
+&lt;li>歷年 308 個掛過 3 號波嘅風之中，平日升上 8 號波嘅比率係 &lt;strong>39.1%&lt;/strong>（84/215），周末反而係 &lt;strong>34.4%&lt;/strong>（32/93）。&lt;/li>
+&lt;li>至於「專揀夜晚先掛波」：成個夜晚（18:00–05:59）掛波佔 &lt;strong>52.2%&lt;/strong>（70/134，差唔多五五波）&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;/ol>
+&lt;hr>
+&lt;p>&lt;em>(以下係(少少)技術部份)&lt;/em>&lt;/p></description></item></channel></rss>
