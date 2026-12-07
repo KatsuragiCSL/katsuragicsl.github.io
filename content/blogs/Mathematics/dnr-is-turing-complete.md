@@ -11,7 +11,7 @@ tags: ['chrome', 'turing-complete', 'computation']
 
 ### TL;DR - look how to do a multiplication with declarativeNetRequest rules in action
 
-[](/dnr-is-turing-complete/unary_mul.gif)
+![](/dnr-is-turing-complete/unary_mul.gif)
 
 Chrome Extensions Manifest V3 replaced the old `webRequest` blocking API with `declarativeNetRequest` (DNR). Instead of running extension JavaScript on every request, you hand the browser a static JSON list of match-and-redirect rules evaluated natively with Google's RE2 regex engine—linear-time, no backreferences, no lookarounds, no explicit loops, no mutable variables.
 
