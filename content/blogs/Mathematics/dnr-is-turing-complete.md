@@ -6,7 +6,7 @@ categories: ["mathematics"]
 tags: ['chrome', 'turing-complete', 'computation']
 ---
 
-> Read the full LaTeX paper here: [declarativeNetRequest is Turing-complete (PDF)](/papers/dnr-is-turing-complete/).
+> Read the full LaTeX paper here: [declarativeNetRequest is Turing-complete (PDF)](/papers/dnr-is-turing-complete/), or on [arxiv](https://arxiv.org/abs/2612.11089).
 > Code, visual browser demo extension, and Lean 4 proofs: [github.com/KatsuragiCSL/dnr-is-turing-complete](https://github.com/KatsuragiCSL/dnr-is-turing-complete) (or download [dnr_turing.py](/dnr-is-turing-complete/dnr_turing.py) and [run_demos.py](/dnr-is-turing-complete/run_demos.py) directly).
 
 ### TL;DR - look how to do a multiplication with declarativeNetRequest rules in action
